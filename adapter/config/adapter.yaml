@@ -1,0 +1,19 @@
+kafka:
+  brokers:
+    - "localhost:9092"
+
+ports:
+  9001: bse.deriv.p1
+  9002: bse.deriv.p2
+  9003: bse.deriv.p3
+  9004: bse.deriv.p4
+  9005: bse.deriv.p5
+  9006: bse.deriv.p6
+
+  9011: bse.equity.p1
+  9012: bse.equity.p2
+  9013: bse.equity.p3
+  9014: bse.equity.p4
+
+  9021: bse.cash.p1
+  9031: bse.commodity.p1
