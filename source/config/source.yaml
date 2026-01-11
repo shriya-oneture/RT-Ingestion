@@ -2,19 +2,19 @@ segments:
   derivative:
     id: 1
     ports: [9001, 9002, 9003, 9004, 9005, 9006]
-    tps: 12000
+    tps: 1200
 
   equity:
     id: 2
     ports: [9011, 9012, 9013, 9014]
-    tps: 8000
+    tps: 800
 
   cash:
     id: 3
     ports: [9021]
-    tps: 2000
+    tps: 200
 
   commodity:
     id: 4
     ports: [9031]
-    tps: 2000
+    tps: 200

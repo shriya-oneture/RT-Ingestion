@@ -5,9 +5,9 @@ com/bse/rt/FlinkJob.class
 com/bse/rt/source/KafkaTLVSource.class
 com/bse/rt/metrics/TradeLatencyMap.class
 com/bse/rt/model/Order.class
-com/bse/rt/model/Trade.class
 com/bse/rt/metrics/LatencyMetric.class
+com/bse/rt/model/Trade.class
 com/bse/rt/util/Env.class
 com/bse/rt/sink/ClickHouseOrderSink.class
-com/bse/rt/decode/TLVDecoder.class
 com/bse/rt/metrics/TPSCounter.class
+com/bse/rt/decode/TLVDecoder.class
