@@ -8,7 +8,7 @@ def apply_trade(pending_orders, trade):
     This function:
     - finds buyer_order_id and seller_order_id in pending_orders
     - subtracts trade.quantity
-    - DOES NOT delete orders even if quantity becomes 0
+    - deletes order if quantity becomes 0 or less
     """
 
     qty = trade.quantity
@@ -18,13 +18,13 @@ def apply_trade(pending_orders, trade):
     if buy_id in pending_orders:
         order = pending_orders[buy_id]
         order.quantity -= qty
-        if order.quantity < 0:
-            order.quantity = 0
+        if order.quantity <= 0:
+            del pending_orders[buy_id]
 
     # Seller side
     sell_id = trade.seller_order_id
     if sell_id in pending_orders:
         order = pending_orders[sell_id]
         order.quantity -= qty
-        if order.quantity < 0:
-            order.quantity = 0
+        if order.quantity <= 0:
+            del pending_orders[sell_id]

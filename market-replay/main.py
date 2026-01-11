@@ -7,8 +7,8 @@ from replay.replay_engine import ReplayEngine
 if __name__ == "__main__":
     symbol = "BANKNIFTY"
 
-    start_time ="2026-01-10 08:11:03.073443849"
-    end_time = "2026-01-10 08:11:15.073443849"
+    start_time ="2026-01-09 08:12:00.005000000"
+    end_time = "2026-01-09 08:12:10.600000000"
 
     engine = ReplayEngine(symbol)
     ob = engine.replay(start_time, end_time)
