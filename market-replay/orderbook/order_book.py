@@ -49,10 +49,17 @@ class OrderBook:
 
         return sorted(sells, key=lambda x: x.price)
 
+    # def top5_buy_trades(self):
+    #     buys = [t for t in self.trades if t.buyer_order_id]
+    #     return sorted(buys, key=lambda x: x.price, reverse=True)[:5]
+
+    # def top5_sell_trades(self):
+    #     sells = [t for t in self.trades if t.seller_order_id]
+    #     return sorted(sells, key=lambda x: x.price)[:5]
     def top5_buy_trades(self):
-        buys = [t for t in self.trades if t.buyer_order_id]
-        return sorted(buys, key=lambda x: x.price, reverse=True)[:5]
+        buys = [t for t in self.trades if t.order_id == t.buyer_order_id]
+        return sorted(buys, key=lambda x: x.trade_time, reverse=True)[:5]
 
     def top5_sell_trades(self):
-        sells = [t for t in self.trades if t.seller_order_id]
-        return sorted(sells, key=lambda x: x.price)[:5]
+        sells = [t for t in self.trades if t.order_id == t.seller_order_id]
+        return sorted(sells, key=lambda x: x.trade_time, reverse=True)[:5]
